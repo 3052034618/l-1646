@@ -1,0 +1,112 @@
+/** @type {import('tailwindcss').Config} */
+
+export default {
+  darkMode: "class",
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        deepspace: {
+          50: "#f0f5ff",
+          100: "#d0e0ff",
+          200: "#a0c0ff",
+          300: "#6090ff",
+          400: "#3060cc",
+          500: "#0A1929",
+          600: "#081420",
+          700: "#061018",
+          800: "#040c10",
+          900: "#020608",
+        },
+        techcyan: {
+          50: "#e6fffa",
+          100: "#b3fff0",
+          200: "#80ffe6",
+          300: "#4dffdb",
+          400: "#1affd1",
+          500: "#00D4AA",
+          600: "#00a888",
+          700: "#007d66",
+          800: "#005244",
+          900: "#002622",
+        },
+        warning: {
+          50: "#fff7ed",
+          100: "#ffedd5",
+          200: "#fed7aa",
+          300: "#fdba74",
+          400: "#fb923c",
+          500: "#FF9F43",
+          600: "#ea8c3a",
+          700: "#c97230",
+          800: "#9c5826",
+          900: "#6e3e1b",
+        },
+        success: {
+          50: "#ecfdf5",
+          100: "#d1fae5",
+          200: "#a7f3d0",
+          300: "#6ee7b7",
+          400: "#34d399",
+          500: "#26C281",
+          600: "#059669",
+          700: "#047857",
+          800: "#065f46",
+          900: "#064e3b",
+        },
+        danger: {
+          50: "#fef2f2",
+          100: "#fee2e2",
+          200: "#fecaca",
+          300: "#fca5a5",
+          400: "#f87171",
+          500: "#FF5252",
+          600: "#dc2626",
+          700: "#b91c1c",
+          800: "#991b1b",
+          900: "#7f1d1d",
+        },
+      },
+      fontFamily: {
+        display: ["Space Grotesk", "system-ui", "sans-serif"],
+        sans: ["Inter", "system-ui", "sans-serif"],
+        mono: ["JetBrains Mono", "monospace"],
+      },
+      boxShadow: {
+        "glow-cyan": "0 0 20px rgba(0, 212, 170, 0.3)",
+        "glow-cyan-lg": "0 0 40px rgba(0, 212, 170, 0.4)",
+        "glow-warning": "0 0 20px rgba(255, 159, 67, 0.3)",
+        "glow-danger": "0 0 20px rgba(255, 82, 82, 0.3)",
+        "card": "0 4px 20px rgba(0, 0, 0, 0.3)",
+        "card-hover": "0 8px 30px rgba(0, 0, 0, 0.4)",
+      },
+      backgroundImage: {
+        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
+        "grid-pattern": "linear-gradient(rgba(0, 212, 170, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 212, 170, 0.03) 1px, transparent 1px)",
+      },
+      backgroundSize: {
+        "grid": "20px 20px",
+      },
+      animation: {
+        "pulse-glow": "pulse-glow 2s ease-in-out infinite",
+        "float": "float 6s ease-in-out infinite",
+        "shimmer": "shimmer 2s linear infinite",
+      },
+      keyframes: {
+        "pulse-glow": {
+          "0%, 100%": { opacity: "1", boxShadow: "0 0 20px rgba(0, 212, 170, 0.3)" },
+          "50%": { opacity: "0.8", boxShadow: "0 0 30px rgba(0, 212, 170, 0.5)" },
+        },
+        "float": {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-10px)" },
+        },
+        "shimmer": {
+          "0%": { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
+        },
+      },
+    },
+  },
+  plugins: [],
+};

@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #0A1929;
+  color: #e0f2f1;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-xl;
+  }
+
+  .glass-card-hover {
+    @apply transition-all duration-300 hover:bg-white/10 hover:border-techcyan-500/30 hover:shadow-glow-cyan;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 bg-techcyan-500 text-deepspace-900 font-medium rounded-lg
+           transition-all duration-200 hover:bg-techcyan-400 hover:shadow-glow-cyan
+           active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-white/10 text-white border border-white/20 rounded-lg
+           transition-all duration-200 hover:bg-white/20 hover:border-techcyan-500/50
+           active:scale-95;
+  }
+
+  .btn-danger {
+    @apply px-4 py-2 bg-danger-500/20 text-danger-400 border border-danger-500/30 rounded-lg
+           transition-all duration-200 hover:bg-danger-500/30 hover:border-danger-500
+           active:scale-95;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 bg-white/5 border border-white/10 rounded-lg
+           text-white placeholder-white/40 outline-none
+           transition-all duration-200 focus:border-techcyan-500/50 focus:bg-white/10
+           focus:ring-1 focus:ring-techcyan-500/30;
+  }
+
+  .status-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .status-pending {
+    @apply bg-warning-500/20 text-warning-400 border border-warning-500/30;
+  }
+
+  .status-running {
+    @apply bg-techcyan-500/20 text-techcyan-400 border border-techcyan-500/30;
+  }
+
+  .status-completed {
+    @apply bg-success-500/20 text-success-400 border border-success-500/30;
+  }
+
+  .status-error {
+    @apply bg-danger-500/20 text-danger-400 border border-danger-500/30;
+  }
+
+  .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg text-white/70
+           transition-all duration-200 hover:bg-white/10 hover:text-white;
+  }
+
+  .sidebar-link-active {
+    @apply bg-techcyan-500/10 text-techcyan-400 border-l-2 border-techcyan-500;
+  }
+
+  .section-title {
+    @apply text-lg font-semibold text-white mb-4 font-display;
+  }
+
+  .data-value {
+    @apply font-mono text-techcyan-400 text-xl font-semibold;
+  }
+
+  .data-label {
+    @apply text-sm text-white/50;
+  }
+
+  .divider {
+    @apply h-px bg-white/10 my-4;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 3px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 212, 170, 0.4);
+  }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.animate-blink {
+  animation: blink 1.5s ease-in-out infinite;
+}
+
+.chart-container {
+  background: linear-gradient(135deg, rgba(255,255,255,0.02) 0%, rgba(255,255,255,0.01) 100%);
+  border-radius: 12px;
+}
